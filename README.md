@@ -112,17 +112,29 @@ Passionate about **understanding how systems work, finding vulnerabilities, and 
 
 ## 🧪 TryHackMe
 
-<img src="https://img.shields.io/badge/TOP%201%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=white">
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏆 Highlights</h3>
+  <p>
+  <img src="https://img.shields.io/badge/TOP%201%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=white">
 <img src="https://img.shields.io/badge/150%2B%20Rooms-212C42?style=for-the-badge&logo=tryhackme&logoColor=white">
-
-<a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-VKX4DAYUSR.pdf">
-  <img src="https://img.shields.io/badge/✓%20Security%20101-2EA44F?style=flat-square">
+</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 Learning Paths</h3>
+<p>
+  <a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-VKX4DAYUSR.pdf">
+  <img src="https://img.shields.io/badge/✓%20Security%20101-2EA44F?style=for-the-badge">
 </a>
 <a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-GZ6RNB8UUG.pdf">
-  <img src="https://img.shields.io/badge/✓%20SOC%20Level%201-2EA44F?style=flat-square">
+  <img src="https://img.shields.io/badge/✓%20SOC%20Level%201-2EA44F?style=for-the-badge">
 </a>
-<img src="https://img.shields.io/badge/✓%20Jr%20Penetration%20Tester-2EA44F?style=flat-square">
-
+<img src="https://img.shields.io/badge/✓%20Jr%20Penetration%20Tester-2EA44F?style=for-the-badge">
+</p>
+    </td>
+  </tr>
+</table>
 </div>
 
 ---
